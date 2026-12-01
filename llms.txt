@@ -13,6 +13,7 @@ Key facts:
 - [Freight quoting software](https://getlaneworks.com/freight-quoting-software.html): what Laneworks is and how it works
 - [How a Laneworks price is set](https://getlaneworks.com/how-pricing-works.html)
 - [Pricing](https://getlaneworks.com/pricing.html)
+- [Facts](https://getlaneworks.com/facts.html): pricing, terms, data handling and how to start, each line quoted from its source page
 - [Enterprise](https://getlaneworks.com/enterprise.html): managed quote desk for multi-branch forwarders
 - [Sample draft reply](https://getlaneworks.com/sample.html)
 - [Security and data](https://getlaneworks.com/security.html)

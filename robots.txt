@@ -3,4 +3,20 @@ Allow: /
 Disallow: /unsubscribe.html
 Disallow: /w/
 
+# AI search and AI assistant crawlers are welcome. Same rules as above,
+# repeated because a named group replaces the * group for that crawler.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /unsubscribe.html
+Disallow: /w/
+
 Sitemap: https://getlaneworks.com/sitemap.xml
