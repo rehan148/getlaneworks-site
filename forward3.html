@@ -1,6 +1,6 @@
-<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Quote on your port's latest charges, each with its source | Laneworks</title>
+<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Forward 3 Quote Requests, Priced Back in Your Name | Laneworks</title>
 <!-- seo:start -->
-<meta name="description" content="Every coming charge change at your port, each with the notice it came from, in your inbox the same day. Then one quote priced from your own rates, in your company's name.">
+<meta name="description" content="We write freight forwarders' quotes for them. Forward 3 recent quote requests and we price them back from your own rates, in your name, the same day. No cost.">
 <link rel="canonical" href="https://getlaneworks.com/forward3.html">
 <meta name="robots" content="noindex,follow">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Laneworks"><meta property="og:locale" content="en_AU">
@@ -23,8 +23,8 @@ a{color:var(--ink)}footer{border-top:1px solid var(--line);margin-top:80px;paddi
 .f{border:2px solid var(--orange);border-radius:14px;padding:18px;display:grid;gap:12px;margin:0 0 10px}.f label{display:grid;gap:6px;font-size:15px;font-weight:600;color:var(--ink)}.f input,.f select,.f textarea{width:100%;padding:12px 14px;border-radius:9px;border:1px solid #CBD2DC;font:inherit;font-weight:400;background:#fff}
 .go{border:0;cursor:pointer;font:inherit;font-weight:700;font-size:18px;margin:4px 0 0;width:100%}.why{font-size:14px;color:#5B6675;margin:0 0 26px}.obj{margin:26px 0 0;padding:0;list-style:none;display:grid;gap:12px}.obj li{border-top:1px solid var(--line);padding-top:12px}</style>
 <body><div class="wrap"><div class="top"><a class="logo" href="/"><i></i>Laneworks</a></div>
-<h1>Quote every job on your port's latest charges.</h1>
-<p style="font-size:19px;color:var(--ink);margin:-6px 0 0">Every coming charge change at your port, each with the notice it came from. In your inbox the same day.</p>
+<h1>Forward 3 quote requests. Get them back priced in your name, the same day.</h1>
+<p style="font-size:19px;color:var(--ink);margin:-6px 0 0">We write freight forwarders' quotes for them, from their own rates. Tell us your port and we'll send its January charge changes first, so the quotes go out on the new numbers. No cost, no call.</p>
 <div class="hero"><b>Example from a real sheet: Patrick import charges, full import box, from 1 January 2027 (A$ ex GST)</b>
 <table><tr><td>Sydney, Port Botany</td><td>+35.55</td></tr><tr><td>Brisbane, Fisherman Islands</td><td>+32.55</td></tr><tr><td>Melbourne, East Swanson Dock</td><td>+46.35</td></tr></table>
 <p class="cap">Landside charge, VBS booking fee and energy charge. Source: Patrick Terminals final notice, 2 December 2026. Your sheet covers the published changes at your port.</p></div>
@@ -37,11 +37,13 @@ a{color:var(--ink)}footer{border-top:1px solid var(--line);margin-top:80px;paddi
 <button class="btn go" type="submit">Send me my port's charge changes</button><p id="s1m" class="small" role="status"></p></form>
 <p class="why">Why your email? It's where your sheet goes.</p>
 <div id="s2w" style="display:none"><p style="font-size:18px;margin:0 0 10px"><b>Done. Your sheet is on its way.</b></p>
-<form id="s2" class="f" novalidate><b style="font-size:17px">Want one quote priced too?</b>
-<label>Paste one recent quote request<textarea name="r1" rows="5" placeholder="The customer's email: what, from where, to where, when. Take out names if you like."></textarea></label>
+<form id="s2" class="f" novalidate><b style="font-size:17px">Now paste up to 3 recent quote requests.</b>
+<label>Quote request 1<textarea name="r1" rows="5" placeholder="The customer's email: what, from where, to where, when. Take out names if you like."></textarea></label>
+<label>Quote request 2 <span style="font-weight:400;font-size:13px;color:#8A94A3">optional</span><textarea name="r2" rows="3"></textarea></label>
+<label>Quote request 3 <span style="font-weight:400;font-size:13px;color:#8A94A3">optional</span><textarea name="r3" rows="3"></textarea></label>
 <label>The rates you used <span style="font-weight:400;font-size:13px;color:#8A94A3">optional</span><textarea name="rates" rows="3"></textarea></label>
-<button class="btn go" type="submit">Price my quote</button><p id="s2m" class="small" role="status"></p></form>
-<p id="s2ok" style="display:none"><b>Got it.</b> It comes back priced from your own rates, in your company's name, the same day. Anything not on your rates is flagged, never guessed.</p>
+<button class="btn go" type="submit">Price my quotes</button><p id="s2m" class="small" role="status"></p></form>
+<p id="s2ok" style="display:none"><b>Got it.</b> They come back priced from your own rates, in your company's name, the same day. Anything not on your rates is flagged, never guessed.</p>
 <p style="margin:16px 0 0;font-size:15px">I'll take you through what these changes mean for your quotes on a 20-minute call. <a href="https://outlook.office.com/bookwithme/user/e3761f7b6fe841b28d9f4b0a87936c0b@getlaneworks.com/meetingtype/Gyhr7jMq0ky-EFUdtWEvug2?anonymous" target="_blank" rel="noopener">Pick a time here</a>.</p></div>
 <ul class="obj">
 <li><b>Is my data safe?</b> What you send is used only for your sheet and your quote, and deleted when you ask.</li>
@@ -57,5 +59,5 @@ if(g("website"))return;if(!g("port")){m.textContent="Choose your main port.";ret
 em=g("email");co=g("company");if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){m.textContent="Add your work email.";return}m.textContent="Sending...";
 fetch("https://desk.getlaneworks.com/lead",{method:"POST",mode:"cors",headers:{"Content-Type":"application/json"},body:JSON.stringify({sid:sid,stage:"contact",page:location.pathname,referrer:document.referrer,utm:utm,answers:{list:"jan-sheet",port:g("port"),port_name:pn,company:co,ad:utm.utm_content||""},contact:{email:em}})}).then(function(r){if(r.ok){a.style.display="none";document.querySelector(".why").style.display="none";document.getElementById("s2w").style.display="block";try{if(window.fbq)fbq("track","Lead",{content_name:"jan-sheet",ad:utm.utm_content||""})}catch(x){}}else{m.textContent="That didn't go through. Email try@quotes.getlaneworks.com with your port."}}).catch(function(){m.textContent="That didn't go through. Email try@quotes.getlaneworks.com with your port."})});
 b.addEventListener("submit",function(ev){ev.preventDefault();var g=function(n){return(b.elements[n].value||"").trim()},m=document.getElementById("s2m");var r1=g("r1");if(r1.length<20){m.textContent="Paste the customer's email text.";return}m.textContent="Sending...";
-fetch("https://desk.getlaneworks.com/forward3",{method:"POST",mode:"cors",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:em,name:"",company:co,requests:[r1],rates:g("rates"),website:"",ref:"jan-sheet-step2",utm:utm})}).then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j}})}).then(function(x){if(x.ok){b.style.display="none";document.getElementById("s2ok").style.display="block";try{if(window.fbq)fbq("track","SubmitApplication",{content_name:"forward3-one"})}catch(e){}}else{m.textContent=(x.j&&x.j.error)||"That didn't go through. Email it to try@quotes.getlaneworks.com."}}).catch(function(){m.textContent="That didn't go through. Email it to try@quotes.getlaneworks.com."})})})();</script>
+fetch("https://desk.getlaneworks.com/forward3",{method:"POST",mode:"cors",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:em,name:"",company:co,requests:[r1,g("r2"),g("r3")].filter(function(x){return x.length>=20}),rates:g("rates"),website:"",ref:"jan-sheet-step2",utm:utm})}).then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j}})}).then(function(x){if(x.ok){b.style.display="none";document.getElementById("s2ok").style.display="block";try{if(window.fbq)fbq("track","SubmitApplication",{content_name:"forward3-one"})}catch(e){}}else{m.textContent=(x.j&&x.j.error)||"That didn't go through. Email it to try@quotes.getlaneworks.com."}}).catch(function(){m.textContent="That didn't go through. Email it to try@quotes.getlaneworks.com."})})})();</script>
 </body></html>
