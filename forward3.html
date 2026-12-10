@@ -60,9 +60,9 @@ a{color:var(--ink)}footer{border-top:1px solid var(--line);margin-top:80px;paddi
 <label>Phone <span style="font-weight:400;font-size:13px;color:#8A94A3">optional, so we can check it arrived</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
 <input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
 <button class="btn go" type="submit">Price it</button><p id="s2m" class="small" role="status"></p></form>
-<p style="font-size:15px;margin:10px 0 0">Or forward up to 3 to <a href="mailto:try@quotes.getlaneworks.com">try@quotes.getlaneworks.com</a>.</p></div>
+<p style="font-size:15px;margin:10px 0 0">Or forward up to 3 to <a href="mailto:try@quotes.getlaneworks.com">try@quotes.getlaneworks.com</a>.</p><p style="font-size:17px;margin:18px 0 0"><b>Rather talk it through?</b> <a href="#" id="bkq4">Book a 20-minute call now</a>.</p><div id="calq4" style="display:none;min-width:300px;height:680px;margin:10px 0 0"></div></div>
 <div id="s2ok" style="display:none;font-size:18px"><p><b>Got it.</b> It comes back to your email, priced from your own rates, in your company's name, the same day. After 3pm? Back by 9am the next working day.</p>
-<p style="margin-top:12px;font-size:16px">When it's back, our founder takes you through it on a 20-minute call. <a href="/book.html?src=forward3">Pick a time here</a>.</p></div>
+<p style="margin-top:14px;font-size:18px"><b>Book your 20-minute call now.</b> Our founder takes you through it on your own quotes. Teams link comes with the invite.</p><div id="calok" style="min-width:300px;height:680px;margin:10px 0 0"></div><p style="font-size:14px;margin:6px 0 0">Calendar not loading? <a href="https://calendly.com/rehan-getlaneworks/20-minute-call">Open it here</a>.</p></div>
 </div>
 <div style="max-width:420px;margin:22px auto 6px"><video id="vsl" src="/media/forward3-vsl-sq.mp4" poster="/media/forward3-vsl-sq-poster.jpg" controls playsinline preload="metadata" style="width:100%;border-radius:14px;display:block;background:#0B1A2E"></video><p style="text-align:center;margin-top:8px;font-size:14px">How it works: 2 minutes. Sound on.</p></div>
 <p style="font-size:18px;margin:14px 0 0"><b>Anything not on your rates is flagged, never guessed.</b></p>
@@ -117,4 +117,10 @@ var v=$("vsl"),done={};v.addEventListener("play",function(){if(!done.p){done.p=1
 })();</script>
 
 <script>(function(){var s=0;document.addEventListener("input",function(e){var t=e.target;if(s||!t||!t.form)return;if(t.type==="email"||t.tagName==="TEXTAREA"){s=1;try{if(window.fbq)fbq("trackCustom","FormStart",{page:location.pathname})}catch(x){}}},true)})();</script>
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<script>(function(){function cal(id){var el=document.getElementById(id);if(!el||el.dataset.on)return;el.dataset.on=1;el.style.display="block";var u=new URLSearchParams(location.search),em="";try{em=(document.querySelector('#q3 input[type=email]')||{}).value||""}catch(e){}
+function go(){if(!window.Calendly){return setTimeout(go,300)}Calendly.initInlineWidget({url:"https://calendly.com/rehan-getlaneworks/20-minute-call?hide_gdpr_banner=1",parentElement:el,prefill:{email:em},utm:{utmSource:u.get("utm_source")||"",utmMedium:u.get("utm_medium")||"",utmCampaign:u.get("utm_campaign")||"",utmContent:u.get("utm_content")||""}})}go();try{if(window.fbq)fbq("trackCustom","BookOpen",{at:id})}catch(e){}}
+document.getElementById("bkq4").addEventListener("click",function(e){e.preventDefault();cal("calq4")});
+new MutationObserver(function(){if(document.getElementById("s2ok").style.display==="block")cal("calok")}).observe(document.getElementById("s2ok"),{attributes:true});
+window.addEventListener("message",function(e){if(e.data&&e.data.event==="calendly.event_scheduled"){try{if(window.fbq)fbq("track","Schedule",{content_name:"forward3-book"})}catch(x){}}})})();</script>
 </body></html>
