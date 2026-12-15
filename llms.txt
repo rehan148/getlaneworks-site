@@ -60,7 +60,7 @@ Key facts:
 
 ## Contact
 - See it on your own work: try@quotes.getlaneworks.com (forward one real quote request; the priced reply comes back by email, no sign-up)
-- Sales: rehan@getlaneworks.com
+- Sales: hello@getlaneworks.com
 - [How to get instant freight quotes](https://getlaneworks.com/blog/how-to-get-instant-freight-quotes.html): what to send in a request, what online instant quotes usually leave out, and how a forwarder replies fast from its own rate sheet
 - [Email automation for logistics companies](https://getlaneworks.com/blog/email-automation-for-logistics-companies.html): which logistics emails to automate, inbox rules vs AI reading, a worked quote example and what stays with a person
 - [What goes into a customs brokerage quote](https://getlaneworks.com/blog/customs-brokerage-quote-australia.html): Australian clearance quote line by line (ABF import processing charge, biosecurity, duty, GST), plus the UK and US customs quote (import VAT, MPF, HMF)
