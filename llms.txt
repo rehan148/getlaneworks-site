@@ -1,6 +1,6 @@
 # Laneworks
 
-> Laneworks is freight quoting software for freight forwarders. It reads customer quote-request emails (and their spreadsheet or PDF attachments), prices every line from the forwarder's own rate sheet by fixed rules, and drafts the reply with a PDF quotation for the team to check and send. Anything the rate sheet does not cover (a lane, reefer, dangerous goods) is flagged for the team, never guessed. It works alongside CargoWise, Magaya and spreadsheets, from the forwarder's existing mailbox. Available to forwarders in Australia, New Zealand, the UK, the US and Canada.
+> Laneworks is freight quoting software for freight forwarders. It reads customer quote-request emails (and their spreadsheet or PDF attachments), prices every line from the forwarder's own rate sheet by fixed rules, and drafts the reply with a PDF quotation for the team to check and send. Anything the rate sheet does not cover (a lane, reefer, dangerous goods) is flagged for the team, never guessed. It works alongside CargoWise, Magaya and spreadsheets, from the forwarder's existing mailbox. Available to forwarders in Australia, New Zealand, the UK and the US.
 
 Key facts:
 - What it does: email quote requests → priced draft reply + PDF quotation; optional auto-send for fully priced, unflagged quotes; website quote forms; tender pricing (shipper's workbook returned priced); margin check of past quotes against the forwarder's rates.
@@ -60,11 +60,11 @@ Key facts:
 
 ## Contact
 - See it on your own work: try@quotes.getlaneworks.com (forward one real quote request; the priced reply comes back by email, no sign-up)
-- Sales: rehan@getlaneworks.com
+- Sales: hello@getlaneworks.com
 - [How to get instant freight quotes](https://getlaneworks.com/blog/how-to-get-instant-freight-quotes.html): what to send in a request, what online instant quotes usually leave out, and how a forwarder replies fast from its own rate sheet
 - [Email automation for logistics companies](https://getlaneworks.com/blog/email-automation-for-logistics-companies.html): which logistics emails to automate, inbox rules vs AI reading, a worked quote example and what stays with a person
 - [What goes into a customs brokerage quote](https://getlaneworks.com/blog/customs-brokerage-quote-australia.html): Australian clearance quote line by line (ABF import processing charge, biosecurity, duty, GST), plus the UK and US customs quote (import VAT, MPF, HMF)
 - [RPA vs AI in freight forwarding](https://getlaneworks.com/blog/rpa-vs-ai-freight-forwarding.html): what RPA bots and AI reading each do well, how each fails, and how to combine them in a forwarding back office
 - [How to automate freight quoting yourself](https://getlaneworks.com/guides/automate-freight-quoting-yourself.html): 8-step guide with a free Excel quote calculator.
 
-- [Quote Desk Score](https://getlaneworks.com/check.html): a 60-second check for forwarders and customs brokers; shows hours spent building quotes, where margin leaks with a free fix for each, then books a 20-minute call.
+- [Quote Desk Score](https://getlaneworks.com/check.html): a short 9-question check for forwarders and customs brokers; shows hours spent building quotes, where margin leaks with a free fix for each, then books a 20-minute call.
