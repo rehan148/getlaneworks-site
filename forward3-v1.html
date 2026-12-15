@@ -76,7 +76,7 @@ var f=document.getElementById("f3l");if(!f)return;var sid="";try{sid=localStorag
 var last={};try{last=JSON.parse(localStorage.getItem("lw_last")||"{}")}catch(e){}var q=new URLSearchParams(location.search),utm={};["utm_source","utm_medium","utm_campaign","utm_content"].forEach(function(k){var v=q.get(k)||last[k];if(v)utm[k]=String(v).slice(0,100)});
 f.addEventListener("submit",function(ev){ev.preventDefault();var e=document.getElementById("f3l-e").value.trim(),m=document.getElementById("f3l-m");if(!/^[^@\s<>"]+@[^@\s<>"]+\.[A-Za-z]{2,}$/.test(e)){m.textContent="Please enter your work email.";return}
 m.textContent="Sending...";fetch("https://desk.getlaneworks.com/lead",{method:"POST",mode:"cors",headers:{"Content-Type":"application/json"},body:JSON.stringify({sid:sid,stage:"contact",page:location.pathname,referrer:document.referrer,utm:utm,answers:{list:"forward3-later",ad:utm.utm_content||""},contact:{email:e}})}).then(function(r){if(r.ok){f.style.display="none";document.getElementById("f3l-ok").style.display="block";try{if(window.fbq)fbq("track","Lead",{content_name:"forward3-email",ad:utm.utm_content||""})}catch(x){}}else{m.textContent="That didn't go through. Copy the address above instead."}}).catch(function(){m.textContent="That didn't go through. Copy the address above instead."})})})();</script>
-<div style="max-width:360px;margin:8px auto 22px"><video src="/media/forward3-vsl.mp4" poster="/media/forward3-vsl-poster.jpg" controls playsinline preload="metadata" style="width:100%;border-radius:14px;display:block;background:#0B1A2E"></video><p class="small" style="text-align:center;margin-top:8px">2 minutes. Sound on.</p></div>
+<div style="max-width:360px;margin:8px auto 22px"><video src="/media/forward3-vsl.mp4" poster="/media/forward3-vsl-poster.jpg" controls playsinline preload="metadata" style="width:100%;border-radius:14px;display:block;background:#0B1A2E"></video><p class="small" style="text-align:center;margin-top:8px">A short video. Sound on.</p></div>
 <p><a class="btn" href="#f3p">Paste your 3 requests</a></p>
 
 <h2>Why this month</h2>
@@ -96,7 +96,7 @@ m.textContent="Sending...";fetch("https://desk.getlaneworks.com/lead",{method:"P
 <h2>Why it is different</h2>
 <ul>
 <li><b>Your rates, fixed rules.</b> Each quote is priced from the rates you send, line by line. The AI reads the request; it never sets a price.</li>
-<li><b>Every change has a source.</b> A charge that moved in January shows the notice it came from, so your team can check it in seconds.</li>
+<li><b>Every change has a source.</b> A charge that moved in January shows the notice it came from, so your team can check it.</li>
 <li><b>Nothing is guessed.</b> Anything not on your rates is flagged for you to price.</li>
 </ul>
 
